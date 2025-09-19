@@ -1,0 +1,65 @@
+#voltar 
+{
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #1e90ff;
+    text-decoration: none;
+    border-bottom: 1.5px solid transparent;
+    transition: border-color 0.3s ease, color 0.3s ease;
+    cursor: pointer;
+    padding: 10px;
+    font-size: larger;
+    position: absolute;
+    top: 55%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+#h
+{
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    position: absolute;
+    top: 22%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+#input 
+{
+    position: absolute;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, rgba(30, 144, 255, 0.1), rgba(0, 86, 179, 0.1));
+    color: #003f7f;
+    box-shadow: 0 4px 8px rgba(30, 144, 255, 0.2);
+    top: 35%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 5px;
+}
+
+#button 
+{
+    background: linear-gradient(135deg, #1e90ff, #0056b3); 
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(30, 144, 255, 0.4); 
+    user-select: none;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 10px;
+    width: 12vw;
+    
+}

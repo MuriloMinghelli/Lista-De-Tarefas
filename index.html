@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+    <title>Tarefas</title>
+</head>
+<body>
+    <div class="container">
+        <h1 id="font" >Criar tarefa</h1>
+        <form action="/" method="post">
+            <input type="text" name="descricao" id="input"  required>
+            </div>
+            <button id="button" type="submit">Adicionar</button>
+        </form>
+    </div>
+    <div>
+        <!-- {% if tarefas|length == 0 %} --> 
+            <p id="p">Nenhuma tarefa encontrada.</p>
+        <!-- {% else %} -->
+            <ul>
+                <!-- {% for tarefa in tarefas %} -->
+                    <!-- <li> -->
+                        <p id="estudo">- Estudar Matemática 📕</p>
+                        <div>
+                            <a id="ref" href="editar.html">Editar</a>
+                            <form action="{{ url_for('Tarefa.deletar_tarefa', tarefa_id=tarefa.id) }}" method="post">
+                                <button id="delet" type="submit">Deletar</button>
+                            </form>
+                        </div>
+                    <!-- </li> -->
+                <!-- {% endfor %} -->
+            </ul>
+        <!-- {% endif %} -->
+    </div>
+</body>
+</html>

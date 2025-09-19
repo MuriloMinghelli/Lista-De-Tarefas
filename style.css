@@ -1,0 +1,105 @@
+.container 
+{
+    position: absolute;
+    top: 17%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+#font
+{
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+#button 
+{
+    background: linear-gradient(135deg, #1e90ff, #0056b3); 
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(30, 144, 255, 0.4); 
+    user-select: none;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    position: absolute;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 10px;
+    width: 12vw;
+    
+}
+
+#input 
+{
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, rgba(30, 144, 255, 0.1), rgba(0, 86, 179, 0.1));
+    color: #003f7f;
+    box-shadow: 0 4px 8px rgba(30, 144, 255, 0.2);
+    padding: 5px;
+}
+
+#p 
+{
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+#ref 
+{
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    position: absolute;
+    top: 57%;
+    left: 45%;
+    transform: translate(-50%, -50%);
+    color: #1e90ff;
+    text-decoration: none;
+    border-bottom: 1.5px solid transparent;
+    font-weight: 500;
+    transition: border-color 0.3s ease, color 0.3s ease;
+    cursor: pointer;
+}
+
+#delet
+{
+    position: absolute;
+    top: 63%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: linear-gradient(135deg, #ff4d4d, #b30000); 
+    color: white;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(255, 77, 77, 0.4);
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    padding: 10px;
+    width: 13vw;
+    font-size: 16px;
+}
+
+#estudo 
+{
+    position: absolute;
+    top: 48.5%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+     font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
